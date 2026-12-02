@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>waypoint_follow</name>
+  <version>0.1.0</version>
+  <description>Sequential waypoint following through the ROS 1 move_base action server.</description>
+
+  <maintainer email="ntuanminh0309@gmail.com">Package Maintainer</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>actionlib</depend>
+  <depend>geometry_msgs</depend>
+  <depend>move_base_msgs</depend>
+  <depend>roscpp</depend>
+  <depend>xmlrpcpp</depend>
+
+  <export/>
+</package>

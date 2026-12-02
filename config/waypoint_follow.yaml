@@ -1,0 +1,14 @@
+map_frame: map
+move_base_action: move_base
+action_server_timeout: 10.0
+# Set to 0 to wait indefinitely for each waypoint.
+goal_timeout: 0.0
+
+# Example route only. Replace with poses in free, mapped space in your map frame.
+# yaw is in radians.
+waypoints:
+  - {name: start_corridor, x: 0.0, y: 0.0, yaw: 0.0}
+  - {name: corridor_corner, x: 2.0, y: 0.0, yaw: 1.5708}
+  - {name: side_room_entry, x: 2.0, y: 1.5, yaw: 3.1416}
+  - {name: far_corridor, x: 0.5, y: 1.5, yaw: -1.5708}
+  - {name: return_point, x: 0.5, y: 0.3, yaw: 0.0}

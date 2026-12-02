@@ -1,0 +1,27 @@
+# Load under the move_base node's private namespace.
+TebLocalPlannerROS:
+  max_vel_x: 0.45
+  max_vel_x_backwards: 0.10
+  max_vel_theta: 1.0
+  acc_lim_x: 0.8
+  acc_lim_theta: 1.5
+  dt_ref: 0.3
+  dt_hysteresis: 0.1
+  min_samples: 3
+  max_global_plan_lookahead_dist: 3.0
+  global_plan_viapoint_sep: -1.0
+  teb_autosize: true
+  min_obstacle_dist: 0.25
+  inflation_dist: 0.35
+  include_costmap_obstacles: true
+  costmap_obstacles_behind_robot_dist: 1.0
+  obstacle_poses_affected: 30
+  weight_optimaltime: 1.0
+  weight_obstacle: 50.0
+  weight_viapoint: 1.0
+  weight_kinematics_nh: 1000.0
+  weight_kinematics_forward_drive: 1.0
+  weight_kinematics_turning_radius: 1.0
+  xy_goal_tolerance: 0.15
+  yaw_goal_tolerance: 0.10
+  free_goal_vel: false

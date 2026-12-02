@@ -1,0 +1,13 @@
+services:
+  waypoint_follow:
+    build:
+      context: .
+      dockerfile: docker/core.dockerfile
+    network_mode: host
+    environment:
+      ROS_MASTER_URI: ${ROS_MASTER_URI:-http://127.0.0.1:11311}
+    volumes:
+      - .:/workspace/src/waypoint_follow:ro
+    working_dir: /workspace
+    stdin_open: true
+    tty: true

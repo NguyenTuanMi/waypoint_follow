@@ -1,0 +1,12 @@
+<launch>
+  <arg name="move_base_action" default="move_base"/>
+
+  <node pkg="waypoint_follow"
+        type="waypoint_follow_node"
+        name="waypoint_follower"
+        output="screen">
+    <rosparam command="load"
+              file="$(find waypoint_follow)/config/waypoint_follow.yaml"/>
+    <param name="move_base_action" value="$(arg move_base_action)"/>
+  </node>
+</launch>
